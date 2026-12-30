@@ -1,0 +1,6 @@
+{
+  "name": "Chess",
+  "description": "Lightweight offline-first local 2-player chess with full rules, algebraic notation, and a minimalist dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
